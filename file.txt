@@ -4,4 +4,4 @@
  - git add .
  - git commit -m 'some msg'
  - git remote add main URL
- - git push
+ - git push main
